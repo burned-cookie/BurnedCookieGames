@@ -1,0 +1,98 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-image: linear-gradient(to bottom, rgb(206, 203, 167), rgb(185, 181, 122));
+}
+div.box{
+    width: 500px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 5px;
+    background-image: linear-gradient(to bottom, rgb(206, 203, 167), rgb(185, 181, 122));
+    border-style: solid;
+    border-width: 3px;
+    border-color: hsl(56, 31%, 60%);
+}
+div.box2{
+    margin: 5px;
+    border-radius: 5px;
+    padding: 1px;
+    background-image: linear-gradient(to bottom, rgb(158, 156, 128), rgb(124, 121, 82));
+    border-style: solid;
+    border-width: 2px;
+    border-color: hsl(56, 20%, 40%);  
+}
+div.box3{
+    margin: 5px;
+    border-radius: 5px;
+    padding: 1px;
+    background-image: linear-gradient(to bottom, rgb(206, 203, 167), rgb(185, 181, 122));
+    border-style: solid;
+    border-width: 2px;
+    border-color: hsl(56, 31%, 60%);
+}
+div.box4{
+    margin: 10px;
+    border-radius: 5px;
+    padding: 1px;
+    border-style: solid;
+    border-width: 2px;
+    background-image: linear-gradient(to bottom, hsl(120, 30%, 73%), hsl(115, 31%, 60%));
+}
+div.box5{
+    width: fit-content;
+    margin: 5px;
+    border-radius: 5px;
+    padding: 1px;
+    padding-left: 3px;
+    padding-right: 3px;
+    background-image: linear-gradient(to bottom, rgb(206, 203, 167), rgb(185, 181, 122));
+    border-style: solid;
+    border-width: 2px;
+    border-color: hsl(56, 31%, 60%);
+}
+a.box{
+    color: black;
+    background-image: linear-gradient(to bottom, rgb(206, 203, 167), rgb(185, 181, 122));
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 2px;
+}
+a{
+    font-weight: bold;
+    color: black;
+}
+button{
+    background-image: linear-gradient(to bottom, rgb(124, 124, 211), rgb(55, 55, 175));
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 2px;
+}
+button:active{
+    background-image: linear-gradient(to bottom, rgb(74, 74, 161), rgb(5, 5, 125));
+}
+img.secret-img{
+    scale: 0.10;
+    opacity: 0.25;
+    margin: -160px;
+}
+div.countingbox{
+    margin: 10px;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 2px;
+    background-image: linear-gradient(to bottom, rgb(167, 206, 167), rgb(127, 185, 122));
+}
+div.row{
+    display: flex;
+}
+.column{
+    flex: 33.33%;
+    margin-left: 5px;
+    margin-right: 5px;
+}
