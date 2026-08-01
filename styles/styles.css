@@ -90,9 +90,13 @@ div.countingbox{
 }
 div.row{
     display: flex;
+    width: fit-content;
 }
 .column{
-    flex: 33.33%;
     margin-left: 5px;
     margin-right: 5px;
+}
+img {
+    max-height: 168px;
+    width: auto;
 }
